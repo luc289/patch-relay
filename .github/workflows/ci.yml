@@ -44,7 +44,7 @@ jobs:
           UPDATE_TYPE: ""
         run: node scripts/risk-gate.js
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: trivy-pr-${{ github.event.pull_request.number }}
           path: trivy.json
